@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-13T00:10:32Z",
+  "updated": "2026-12-13T23:50:01Z",
   "source": "https://huggingface.co/api/models?author=kuleshov-group&expand[]=downloadsAllTime",
-  "total": 350662,
+  "total": 350719,
   "count": 7,
   "models": [
     {
       "id": "kuleshov-group/PlantCAD2-Small-l24-d0768",
-      "downloads": 133154
+      "downloads": 133181
     },
     {
       "id": "kuleshov-group/PlantCaduceus_l32",
-      "downloads": 67676
+      "downloads": 67691
     },
     {
       "id": "kuleshov-group/PlantCAD2-Large-l48-d1536",
-      "downloads": 49776
+      "downloads": 49784
     },
     {
       "id": "kuleshov-group/PlantCaduceus_l20",
-      "downloads": 45488
+      "downloads": 45491
     },
     {
       "id": "kuleshov-group/PlantCaduceus_l28",
-      "downloads": 39449
+      "downloads": 39450
     },
     {
       "id": "kuleshov-group/PlantCAD2-Medium-l48-d1024",
-      "downloads": 11829
+      "downloads": 11831
     },
     {
       "id": "kuleshov-group/PlantCaduceus_l24",
-      "downloads": 3290
+      "downloads": 3291
     }
   ]
 }
